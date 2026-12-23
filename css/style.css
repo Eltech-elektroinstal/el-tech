@@ -1,116 +1,275 @@
-<!DOCTYPE html>
-<html lang="pl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EL TECH – Profesjonalne Instalacje Elektryczne | Siemiatycze</title>
-  <meta name="description" content="Usługi elektryczne Siemiatycze i okolice. Instalacje elektryczne, modernizacje, rozdzielnice, pomiary, oświetlenie LED oraz usuwanie awarii 24/7.">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+:root {
+  --bg-dark: #111111;
+  --bg-light: #f5f5f5;
+  --accent: #ffd400;
+  --accent-hover: #e6bf00;
+  --text-dark: #222222;
+  --text-light: #ffffff;
+  --card-bg: #ffffff;
+}
 
-  <!-- Nawigacja -->
-  <nav>
-    <div class="nav-container">
-      <a href="#" class="logo">⚡ EL TECH</a>
-      <div class="nav-links">
-        <a href="#uslugi">Usługi</a>
-        <a href="#dlaczego-my">O firmie</a>
-        <a href="#kontakt">Kontakt</a>
-      </div>
-    </div>
-  </nav>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-  <!-- Nagłówek -->
-  <header>
-    <h1>EL TECH</h1>
-    <p>Profesjonalne Instalacje Elektryczne w Siemiatyczach i okolicach. Bezpieczeństwo, terminowość i solidne wykonanie.</p>
-    <a href="tel:668115551" class="btn">📞 Zadzwoń: 668 115 551</a>
-    <a href="#uslugi" class="btn btn-outline">Zobacz ofertę</a>
-  </header>
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
 
-  <!-- Usługi -->
-  <section id="uslugi">
-    <h2>Nasze Usługi</h2>
-    <div class="services-grid">
-      <div class="card">
-        <h3>🔌 Instalacje elektryczne</h3>
-        <p>Kompleksowe wykonywanie nowych instalacji elektrycznych w domach jednorodzinnych, mieszkaniach, lokalach usługowych i obiektach przemysłowych.</p>
-      </div>
-      <div class="card">
-        <h3>🛠️ Modernizacja instalacji</h3>
-        <p>Wymiana starych instalacji aluminiowych na bezpieczne miedziane, dostosowanie sieci do większego obciążenia i współczesnych standardów.</p>
-      </div>
-      <div class="card">
-        <h3>💡 Oświetlenie LED</h3>
-        <p>Projektowanie i montaż energooszczędnego oświetlenia wewnętrznego, zewnętrznego, ogrodowego oraz dekoracyjnych taśm LED.</p>
-      </div>
-      <div class="card">
-        <h3>⚡ Rozdzielnice elektryczne</h3>
-        <p>Prefabykacja, montaż i modernizacja rozdzielnic głównych oraz podrozdzielnic z pełnym zabezpieczeniem przeciwprzepięciowym i różnicowoprądowym.</p>
-      </div>
-      <div class="card">
-        <h3>📋 Pomiary elektryczne</h3>
-        <p>Wykonywanie okresowych oraz odbiorczych pomiarów ochronnych (rezystancji izolacji, uziemienia, wyłączników RCD) wraz z pełną dokumentacją.</p>
-      </div>
-      <div class="card">
-        <h3>🚨 Usuwanie awarii</h3>
-        <p>Szybka diagnostyka i naprawa usterek elektrycznych, zwarć, zaników faz oraz uszkodzonych przewodów.</p>
-      </div>
-    </div>
-  </section>
+/* Nawigacja */
+nav {
+  background: #000;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid var(--accent);
+}
 
-  <!-- Dlaczego warto -->
-  <section id="dlaczego-my" class="features-section">
-    <h2>Dlaczego EL TECH?</h2>
-    <div class="features-container">
-      <div class="feature-box">
-        <h3>Uprawnienia SEP</h3>
-        <p>Posiadamy niezbędne kwalifikacje do wykonywania prac instalacyjnych oraz pomiarowych.</p>
-      </div>
-      <div class="feature-box">
-        <h3>Darmowa wycena</h3>
-        <p>Dojeżdżamy do klienta, doradzamy optymalne rozwiązania i przygotowujemy przejrzysty kosztorys.</p>
-      </div>
-      <div class="feature-box">
-        <h3>Działamy lokalnie</h3>
-        <p>Obsługujemy Siemiatycze oraz okoliczne miejscowości w promieniu do 50 km.</p>
-      </div>
-    </div>
-  </section>
+.nav-container {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-  <!-- Kontakt -->
-  <section id="kontakt">
-    <div class="emergency-banner">
-      <h3>Nagła awaria prądu?</h3>
-      <p>Nie ryzykuj samodzielnych napraw – skontaktuj się z nami, aby szybko przywrócić zasilanie.</p>
-      <a href="tel:668115551" class="btn">Zadzwoń teraz: 668 115 551</a>
-    </div>
+.logo {
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 1.3rem;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
 
-    <h2 style="margin-top: 50px;">Kontakt</h2>
-    <div class="contact-grid">
-      <div class="contact-item">
-        <strong>📍 Lokalizacja</strong>
-        <p>Siemiatycze i okolice<br>(woj. podlaskie)</p>
-      </div>
-      <div class="contact-item">
-        <strong>📞 Telefon</strong>
-        <p><a href="tel:668115551">668 115 551</a></p>
-      </div>
-      <div class="contact-item">
-        <strong>✉️ E-mail</strong>
-        <p><a href="mailto:instalacje.elektryczne@gmail.com">instalacje.elektryczne@gmail.com</a></p>
-      </div>
-    </div>
-  </section>
+.nav-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
 
-  <!-- Stopka -->
-  <footer>
-    <p>&copy; 2026 EL TECH – Profesjonalne Instalacje Elektryczne. Wszelkie prawa zastrzeżone.</p>
-  </footer>
+.nav-links a:hover {
+  color: var(--accent);
+}
 
-  <!-- Przycisk mobilny -->
-  <a href="tel:668115551" class="mobile-call">📞 Zadzwoń teraz: 668 115 551</a>
+/* Nagłówek główny */
+header {
+  background: linear-gradient(rgba(17, 17, 17, 0.85), rgba(17, 17, 17, 0.95)), #111;
+  color: var(--text-light);
+  text-align: center;
+  padding: 90px 20px;
+}
+
+header h1 {
+  color: var(--accent);
+  font-size: 3rem;
+  margin: 0 0 10px 0;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--bg-dark);
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  margin-left: 10px;
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: var(--bg-dark);
+}
+
+/* Sekcje ogólne */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: var(--accent);
+  margin: 10px auto 0;
+}
+
+/* Siatka usług (Karty) */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  border-top: 4px solid var(--accent);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--bg-dark);
+}
+
+/* Sekcja Dlaczego my */
+.features-section {
+  background: var(--bg-dark);
+  color: var(--text-light);
+  max-width: 100%;
+}
+
+.features-container {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+.feature-box h3 {
+  color: var(--accent);
+}
+
+/* Baner awaryjny */
+.emergency-banner {
+  background: var(--accent);
+  color: var(--bg-dark);
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+}
+
+.emergency-banner h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.5rem;
+}
+
+.emergency-banner .btn {
+  background: var(--bg-dark);
+  color: var(--accent);
+  margin-top: 10px;
+}
+
+/* Kontakt */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.contact-item strong {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.contact-item a {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+/* Stopka */
+footer {
+  background: #000;
+  color: #888;
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 0.9rem;
+}
+
+/* Przyklejony przycisk na telefonach */
+.mobile-call {
+  display: none;
+}
+
+@media (max-width: 650px) {
+  .nav-links {
+    display: none;
+  }
+  header h1 {
+    font-size: 2.2rem;
+  }
+  .btn-outline {
+    margin: 10px 0 0 0;
+    display: block;
+  }
+  .mobile-call {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--accent);
+    color: var(--bg-dark);
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    z-index: 999;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+  }
+  footer {
+    padding-bottom: 70px;
+  }
+}
+
 
 </body>
 </html>
