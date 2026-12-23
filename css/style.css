@@ -22,9 +22,10 @@ body {
 }
 
 /* Nawigacja */
+/* Nawigacja na całą szerokość ekranu */
 nav {
   background: #000;
-  padding: 12px 20px;
+  padding: 14px 30px;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -32,11 +33,14 @@ nav {
 }
 
 .nav-container {
-  max-width: 1050px;
-  margin: auto;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
 .logo {
@@ -51,17 +55,25 @@ nav {
 }
 
 .logo img {
-  height: 300px;
+  height: 55px;
   width: auto;
   border-radius: 4px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
 }
 
 .nav-links a {
   color: var(--text-light);
   text-decoration: none;
-  margin-left: 22px;
-  font-size: 0.95rem;
-  font-weight: 500;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
   transition: color 0.3s;
 }
 
