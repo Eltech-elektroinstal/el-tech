@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EL TECH – Profesjonalne Instalacje Elektryczne | Siemiatycze</title>
-  <meta name="description" content="Usługi elektryczne Siemiatycze i okolice. Instalacje elektryczne, modernizacje, rozdzielnice, pomiary, oświetlenie LED oraz usuwanie awarii 24/7.">
+  <title>EL Tech Elektroinstal – Profesjonalne Instalacje Elektryczne | Siemiatycze</title>
+  <meta name="description" content="EL Tech Elektroinstal – profesjonalnie, bezpiecznie, na czas. Instalacje elektryczne, modernizacje, pomiary i usuwanie awarii w Siemiatyczach i okolicach. Tel: 791 612 179.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -12,9 +12,13 @@
   <!-- Nawigacja -->
   <nav>
     <div class="nav-container">
-      <a href="#" class="logo">⚡ EL TECH</a>
+      <a href="#" class="logo">
+        <img src="logo.png" alt="EL Tech Elektroinstal" onerror="this.style.display='none'">
+        <span>EL Tech Elektroinstal</span>
+      </a>
       <div class="nav-links">
         <a href="#uslugi">Usługi</a>
+        <a href="#realizacje">Realizacje</a>
         <a href="#dlaczego-my">O firmie</a>
         <a href="#kontakt">Kontakt</a>
       </div>
@@ -23,10 +27,11 @@
 
   <!-- Nagłówek -->
   <header>
-    <h1>EL TECH</h1>
-    <p>Profesjonalne Instalacje Elektryczne w Siemiatyczach i okolicach. Bezpieczeństwo, terminowość i solidne wykonanie.</p>
-    <a href="tel:668115551" class="btn">📞 Zadzwoń: 668 115 551</a>
-    <a href="#uslugi" class="btn btn-outline">Zobacz ofertę</a>
+    <div class="slogan">PROFESJONALNIE. BEZPIECZNIE. NA CZAS.</div>
+    <h1>EL Tech Elektroinstal</h1>
+    <p class="subtitle">Kompleksowe usługi elektryczne w Siemiatyczach i okolicach. Instalacje domowe i przemysłowe, modernizacje, pomiary oraz usuwanie awarii.</p>
+    <a href="tel:791612179" class="btn">📞 Zadzwoń: 791 612 179</a>
+    <a href="#realizacje" class="btn btn-outline">Zobacz realizacje</a>
   </header>
 
   <!-- Usługi -->
@@ -38,7 +43,7 @@
         <p>Kompleksowe wykonywanie nowych instalacji elektrycznych w domach jednorodzinnych, mieszkaniach, lokalach usługowych i obiektach przemysłowych.</p>
       </div>
       <div class="card">
-        <h3>🛠️ Modernizacja instalacji</h3>
+        <h3>🛠️ Modernizacje instalacji</h3>
         <p>Wymiana starych instalacji aluminiowych na bezpieczne miedziane, dostosowanie sieci do większego obciążenia i współczesnych standardów.</p>
       </div>
       <div class="card">
@@ -47,7 +52,7 @@
       </div>
       <div class="card">
         <h3>⚡ Rozdzielnice elektryczne</h3>
-        <p>Prefabykacja, montaż i modernizacja rozdzielnic głównych oraz podrozdzielnic z pełnym zabezpieczeniem przeciwprzepięciowym i różnicowoprądowym.</p>
+        <p>Prefabrykacja, montaż i modernizacja rozdzielnic głównych oraz podrozdzielnic z pełnym zabezpieczeniem przeciwprzepięciowym i różnicowoprądowym.</p>
       </div>
       <div class="card">
         <h3>📋 Pomiary elektryczne</h3>
@@ -60,13 +65,36 @@
     </div>
   </section>
 
+  <!-- Realizacje / Galeria -->
+  <section id="realizacje">
+    <h2>Nasze Realizacje</h2>
+    <div class="gallery-grid">
+      <!-- Aby dodać nowe zdjęcie, wrzuć je do folderu 'realizacje' i skopiuj poniższy blok div -->
+      <div class="gallery-item" onclick="openLightbox('realizacje/realizacja1.png')">
+        <img src="realizacje/realizacja1.png" alt="Montaż rozdzielnicy elektrycznej">
+        <div class="gallery-caption">Prefabrykacja i montaż nowoczesnej rozdzielnicy domowej</div>
+      </div>
+
+      <div class="gallery-item" onclick="openLightbox('realizacje/realizacja2.png')">
+        <img src="realizacje/realizacja2.png" alt="Oświetlenie LED w suficie podwieszanym">
+        <div class="gallery-caption">Montaż oświetlenia LED w suficie podwieszanym</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Podgląd zdjęcia na pełnym ekranie -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Powiększone zdjęcie realizacji">
+  </div>
+
   <!-- Dlaczego warto -->
   <section id="dlaczego-my" class="features-section">
-    <h2>Dlaczego EL TECH?</h2>
+    <h2>Dlaczego EL Tech?</h2>
     <div class="features-container">
       <div class="feature-box">
         <h3>Uprawnienia SEP</h3>
-        <p>Posiadamy niezbędne kwalifikacje do wykonywania prac instalacyjnych oraz pomiarowych.</p>
+        <p>Posiadamy pełne kwalifikacje do wykonywania prac instalacyjnych oraz pomiarowych.</p>
       </div>
       <div class="feature-box">
         <h3>Darmowa wycena</h3>
@@ -84,7 +112,7 @@
     <div class="emergency-banner">
       <h3>Nagła awaria prądu?</h3>
       <p>Nie ryzykuj samodzielnych napraw – skontaktuj się z nami, aby szybko przywrócić zasilanie.</p>
-      <a href="tel:668115551" class="btn">Zadzwoń teraz: 668 115 551</a>
+      <a href="tel:791612179" class="btn">Zadzwoń teraz: 791 612 179</a>
     </div>
 
     <h2 style="margin-top: 50px;">Kontakt</h2>
@@ -95,22 +123,37 @@
       </div>
       <div class="contact-item">
         <strong>📞 Telefon</strong>
-        <p><a href="tel:668115551">668 115 551</a></p>
+        <p><a href="tel:791612179">791 612 179</a></p>
       </div>
       <div class="contact-item">
         <strong>✉️ E-mail</strong>
-        <p><a href="mailto:instalacje.elektryczne@gmail.com">instalacje.elektryczne@gmail.com</a></p>
+        <p><a href="mailto:eltech.elektroinstal@gmail.com">eltech.elektroinstal@gmail.com</a></p>
+      </div>
+      <div class="contact-item">
+        <strong>🌐 Strona WWW</strong>
+        <p><a href="https://elektryczne.pl" target="_blank">www.eltech-instalacje.elektryczne.pl</a></p>
       </div>
     </div>
   </section>
 
   <!-- Stopka -->
   <footer>
-    <p>&copy; 2026 EL TECH – Profesjonalne Instalacje Elektryczne. Wszelkie prawa zastrzeżone.</p>
+    <p>&copy; 2026 EL Tech Elektroinstal – Profesjonalnie. Bezpiecznie. Na czas.</p>
   </footer>
 
   <!-- Przycisk mobilny -->
-  <a href="tel:668115551" class="mobile-call">📞 Zadzwoń teraz: 668 115 551</a>
+  <a href="tel:791612179" class="mobile-call">📞 Zadzwoń teraz: 791 612 179</a>
+
+  <!-- Skrypt do powiększania zdjęć w galerii -->
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').style.display = 'flex';
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').style.display = 'none';
+    }
+  </script>
 
 </body>
 </html>
