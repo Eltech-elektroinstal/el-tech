@@ -1,1 +1,116 @@
-body{font-family:Arial;margin:0;background:#f5f5f5;color:#222}header{background:#111;color:#fff;text-align:center;padding:80px 20px}h1{color:#ffd400}.btn{display:inline-block;background:#ffd400;color:#111;padding:12px 20px;text-decoration:none;border-radius:6px}section{max-width:900px;margin:auto;padding:40px 20px}ul{line-height:2}
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EL TECH – Profesjonalne Instalacje Elektryczne | Siemiatycze</title>
+  <meta name="description" content="Usługi elektryczne Siemiatycze i okolice. Instalacje elektryczne, modernizacje, rozdzielnice, pomiary, oświetlenie LED oraz usuwanie awarii 24/7.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Nawigacja -->
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="logo">⚡ EL TECH</a>
+      <div class="nav-links">
+        <a href="#uslugi">Usługi</a>
+        <a href="#dlaczego-my">O firmie</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Nagłówek -->
+  <header>
+    <h1>EL TECH</h1>
+    <p>Profesjonalne Instalacje Elektryczne w Siemiatyczach i okolicach. Bezpieczeństwo, terminowość i solidne wykonanie.</p>
+    <a href="tel:668115551" class="btn">📞 Zadzwoń: 668 115 551</a>
+    <a href="#uslugi" class="btn btn-outline">Zobacz ofertę</a>
+  </header>
+
+  <!-- Usługi -->
+  <section id="uslugi">
+    <h2>Nasze Usługi</h2>
+    <div class="services-grid">
+      <div class="card">
+        <h3>🔌 Instalacje elektryczne</h3>
+        <p>Kompleksowe wykonywanie nowych instalacji elektrycznych w domach jednorodzinnych, mieszkaniach, lokalach usługowych i obiektach przemysłowych.</p>
+      </div>
+      <div class="card">
+        <h3>🛠️ Modernizacja instalacji</h3>
+        <p>Wymiana starych instalacji aluminiowych na bezpieczne miedziane, dostosowanie sieci do większego obciążenia i współczesnych standardów.</p>
+      </div>
+      <div class="card">
+        <h3>💡 Oświetlenie LED</h3>
+        <p>Projektowanie i montaż energooszczędnego oświetlenia wewnętrznego, zewnętrznego, ogrodowego oraz dekoracyjnych taśm LED.</p>
+      </div>
+      <div class="card">
+        <h3>⚡ Rozdzielnice elektryczne</h3>
+        <p>Prefabykacja, montaż i modernizacja rozdzielnic głównych oraz podrozdzielnic z pełnym zabezpieczeniem przeciwprzepięciowym i różnicowoprądowym.</p>
+      </div>
+      <div class="card">
+        <h3>📋 Pomiary elektryczne</h3>
+        <p>Wykonywanie okresowych oraz odbiorczych pomiarów ochronnych (rezystancji izolacji, uziemienia, wyłączników RCD) wraz z pełną dokumentacją.</p>
+      </div>
+      <div class="card">
+        <h3>🚨 Usuwanie awarii</h3>
+        <p>Szybka diagnostyka i naprawa usterek elektrycznych, zwarć, zaników faz oraz uszkodzonych przewodów.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dlaczego warto -->
+  <section id="dlaczego-my" class="features-section">
+    <h2>Dlaczego EL TECH?</h2>
+    <div class="features-container">
+      <div class="feature-box">
+        <h3>Uprawnienia SEP</h3>
+        <p>Posiadamy niezbędne kwalifikacje do wykonywania prac instalacyjnych oraz pomiarowych.</p>
+      </div>
+      <div class="feature-box">
+        <h3>Darmowa wycena</h3>
+        <p>Dojeżdżamy do klienta, doradzamy optymalne rozwiązania i przygotowujemy przejrzysty kosztorys.</p>
+      </div>
+      <div class="feature-box">
+        <h3>Działamy lokalnie</h3>
+        <p>Obsługujemy Siemiatycze oraz okoliczne miejscowości w promieniu do 50 km.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt">
+    <div class="emergency-banner">
+      <h3>Nagła awaria prądu?</h3>
+      <p>Nie ryzykuj samodzielnych napraw – skontaktuj się z nami, aby szybko przywrócić zasilanie.</p>
+      <a href="tel:668115551" class="btn">Zadzwoń teraz: 668 115 551</a>
+    </div>
+
+    <h2 style="margin-top: 50px;">Kontakt</h2>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <strong>📍 Lokalizacja</strong>
+        <p>Siemiatycze i okolice<br>(woj. podlaskie)</p>
+      </div>
+      <div class="contact-item">
+        <strong>📞 Telefon</strong>
+        <p><a href="tel:668115551">668 115 551</a></p>
+      </div>
+      <div class="contact-item">
+        <strong>✉️ E-mail</strong>
+        <p><a href="mailto:instalacje.elektryczne@gmail.com">instalacje.elektryczne@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stopka -->
+  <footer>
+    <p>&copy; 2026 EL TECH – Profesjonalne Instalacje Elektryczne. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+
+  <!-- Przycisk mobilny -->
+  <a href="tel:668115551" class="mobile-call">📞 Zadzwoń teraz: 668 115 551</a>
+
+</body>
+</html>
