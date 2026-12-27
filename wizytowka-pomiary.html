@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Wizytówka Pomiary Elektryczne – EL Tech Instalacje Elektryczne</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #e5e5e5; margin: 0; padding: 30px; display: flex; flex-direction: column; align-items: center; gap: 25px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .controls { text-align: center; }
+    .btn-print { background: #ffd400; color: #111; border: none; padding: 12px 24px; font-weight: bold; font-size: 14px; border-radius: 6px; cursor: pointer; }
+    .card { width: 85mm; height: 55mm; background: #111111; color: #ffffff; border-radius: 2mm; box-shadow: 0 8px 20px rgba(0,0,0,0.25); overflow: hidden; position: relative; box-sizing: border-box; page-break-inside: avoid; }
+    
+    /* AWERS: Zdjęcie pomiarów + logo + specjalizacja */
+    .front {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 4.5mm;
+      border-bottom: 3mm solid #ffd400;
+      background-color: #111111;
+      background-image: linear-gradient(rgba(10, 10, 10, 0.55), rgba(10, 10, 10, 0.72)), url('usluga-pomiary.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .front img {
+      width: 60mm;
+      height: auto;
+      margin-bottom: 2mm;
+      mix-blend-mode: lighten;
+      filter: drop-shadow(0 2px 5px rgba(0,0,0,0.95));
+    }
+    .front .badge {
+      background: #ffd400;
+      color: #111111;
+      font-size: 6.5pt;
+      font-weight: 800;
+      padding: 1mm 3mm;
+      border-radius: 1mm;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 1.5mm;
+    }
+    .front .slogan {
+      color: #ffffff;
+      font-size: 6.8pt;
+      font-weight: bold;
+      font-style: italic;
+      letter-spacing: 1px;
+      text-shadow: 0 1px 4px #000;
+    }
+
+    /* REWERS: Układ 3-kolumnowy */
+    .back {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 3.8mm 3.5mm;
+      border-top: 2.5mm solid #ffd400;
+      background-color: #111111;
+      background-image: linear-gradient(rgba(12, 12, 12, 0.88), rgba(12, 12, 12, 0.92)), url('usluga-pomiary.jpg');
+      background-size: cover;
+      background-position: center;
+      gap: 2mm;
+    }
+    
+    .qr-col {
+      width: 21mm;
+      display: flex;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .qr-box {
+      background: #ffffff;
+      padding: 1.2mm;
+      border-radius: 1.5mm;
+      border: 1.5px solid #ffd400;
+      text-align: center;
+      width: 20.5mm;
+    }
+    .qr-box img {
+      width: 17.5mm;
+      height: 17.5mm;
+      display: block;
+      margin: auto;
+    }
+    .qr-box span {
+      display: block;
+      color: #111111;
+      font-size: 4.5pt;
+      font-weight: bold;
+      margin-top: 0.8mm;
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .info {
+      flex: 1;
+      text-align: center;
+      font-size: 6.2pt;
+      line-height: 1.35;
+    }
+    .info h3 {
+      margin: 0 0 1mm 0;
+      color: #ffd400;
+      font-size: 7.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+      line-height: 1.15;
+    }
+    .info .services {
+      margin: 1.5mm 0;
+      padding: 1.5mm 0;
+      border-top: 1px solid #444;
+      border-bottom: 1px solid #444;
+      font-size: 5.5pt;
+      color: #f0f0f0;
+      line-height: 1.3;
+    }
+    .info p {
+      margin: 0.6mm 0;
+      color: #f5f5f5;
+    }
+    
+    @media print {
+      body { background: #ffffff; padding: 10mm; }
+      .controls { display: none; }
+      .card { box-shadow: none; border: 0.2mm solid #ccc; margin-bottom: 10mm; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="controls">
+    <button class="btn-print" onclick="window.print()">🖨️ Drukuj / Zapisz wizytówkę pomiarową jako PDF (85 × 55 mm)</button>
+  </div>
+
+  <!-- AWERS -->
+  <div class="card front">
+    <img src="logo-wizytowka.jpg" alt="EL Tech Instalacje Elektryczne">
+    <div class="badge">Badania i Pomiary Elektryczne</div>
+    <div class="slogan">PROTOKOŁY ODBIORCZE I OKRESOWE • UPRAWNIENIA SEP</div>
+  </div>
+
+  <!-- REWERS (3 KOLUMNY) -->
+  <div class="card back" contenteditable="true">
+    <!-- Lewa kolumna: QR Kontakt -->
+    <div class="qr-col">
+      <div class="qr-box">
+        <img src="qr-code vcf  prosty.png" alt="QR Kontakt">
+        <span>Zapisz<br>kontakt</span>
+      </div>
+    </div>
+
+    <!-- Środkowa kolumna: Zakres pomiarów i kontakt -->
+    <div class="info">
+      <h3>Pomiary Elektryczne<br><span style="color:#fff; font-size:6pt;">EL Tech • Siemiatycze i okolice</span></h3>
+      <div class="services">
+        • Odbiory budynków i przeglądy 5-letnie<br>
+        • Pomiary do ubezpieczenia nieruchomości<br>
+        • Badanie RCD, pętli zwarcia (Zs), izolacji<br>
+        • Pomiary uziemień i pełne protokoły (SEP)
+      </div>
+      <p>📞 <strong>791 612 179</strong></p>
+      <p style="font-size:5.5pt;">✉️ eltech.elektroinstal@gmail.com</p>
+      <p style="font-size:5.1pt; color:#ffd400;">🌐 www.eltech-instalacje.elektryczne.pl</p>
+    </div>
+
+    <!-- Prawa kolumna: QR Strona WWW -->
+    <div class="qr-col">
+      <div class="qr-box">
+        <img src="qr-code website github logo.png" alt="QR Strona WWW">
+        <span>Nasza<br>strona WWW</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
