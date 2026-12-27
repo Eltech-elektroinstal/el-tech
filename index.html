@@ -3,13 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EL Tech Instalacje Elektryczne – Profesjonalne Usługi Elektryczne | Siemiatycze</title>
-  <meta name="description" content="EL Tech Instalacje Elektryczne – profesjonalnie, bezpiecznie, na czas. Instalacje elektryczne, modernizacje, pomiary i usuwanie awarii w Siemiatyczach i okolicach. Tel: 791 612 179.">
+  <title>EL Tech Instalacje Elektryczne – Siemiatycze</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Nawigacja -->
   <nav>
     <div class="nav-container">
       <a href="#" class="logo">
@@ -24,10 +22,9 @@
     </div>
   </nav>
 
-  <!-- Nagłówek z pełnoekranowym banerem -->
   <header class="hero-banner">
     <div class="banner-image-wrapper">
-      <img src="baner-glowny.png" alt="EL Tech Instalacje Elektryczne - Profesjonalnie. Bezpiecznie. Na czas.">
+      <img src="baner-glowny.png" alt="EL Tech Instalacje Elektryczne">
     </div>
     <div class="hero-cta-bar">
       <p class="subtitle">Kompleksowe usługi elektryczne w Siemiatyczach i okolicach. Instalacje domowe i przemysłowe, modernizacje, pomiary oraz usuwanie awarii.</p>
@@ -38,7 +35,6 @@
     </div>
   </header>
 
-  <!-- Usługi -->
   <section id="uslugi">
     <h2>Nasze Usługi</h2>
     <div class="services-grid">
@@ -49,7 +45,6 @@
           <p>Kompleksowe wykonywanie nowych instalacji elektrycznych w domach jednorodzinnych, mieszkaniach i obiektach przemysłowych.</p>
         </div>
       </div>
-
       <div class="card">
         <img src="uslugi/usluga-modernizacje.jpg" alt="Modernizacje instalacji" class="card-img" loading="lazy">
         <div class="card-body">
@@ -57,7 +52,6 @@
           <p>Wymiana starych instalacji aluminiowych na bezpieczne miedziane oraz dostosowanie sieci do większego obciążenia.</p>
         </div>
       </div>
-
       <div class="card">
         <img src="uslugi/usluga-led.jpg" alt="Oświetlenie LED" class="card-img" loading="lazy">
         <div class="card-body">
@@ -65,7 +59,6 @@
           <p>Projektowanie i montaż energooszczędnego oświetlenia wewnętrznego, zewnętrznego, ogrodowego oraz taśm LED.</p>
         </div>
       </div>
-
       <div class="card">
         <img src="uslugi/usluga-rozdzielnice.jpg" alt="Rozdzielnice elektryczne" class="card-img" loading="lazy">
         <div class="card-body">
@@ -73,7 +66,6 @@
           <p>Prefabrykacja, montaż i modernizacja rozdzielnic głównych oraz podrozdzielnic z pełnym zabezpieczeniem.</p>
         </div>
       </div>
-
       <div class="card">
         <img src="uslugi/usluga-pomiary.jpg" alt="Pomiary elektryczne" class="card-img" loading="lazy">
         <div class="card-body">
@@ -81,7 +73,6 @@
           <p>Wykonywanie okresowych oraz odbiorczych pomiarów ochronnych (izolacji, uziemienia, RCD) wraz z protokołami.</p>
         </div>
       </div>
-
       <div class="card">
         <img src="uslugi/usluga-awarie.jpg" alt="Usuwanie awarii" class="card-img" loading="lazy">
         <div class="card-body">
@@ -92,10 +83,8 @@
     </div>
   </section>
 
-  <!-- Realizacje / Galeria -->
   <section id="realizacje">
     <h2>Nasze Realizacje</h2>
-
     <div class="filter-buttons">
       <button class="filter-btn active" onclick="filterGallery('all', this)">Wszystkie (20)</button>
       <button class="filter-btn" onclick="filterGallery('rozdzielnice', this)">Rozdzielnice</button>
@@ -106,80 +95,136 @@
     </div>
 
     <div class="gallery-grid">
-      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja1.jpg')">
-        <img src="realizacje/realizacja1.jpg" alt="Rozdzielnica 1" loading="lazy">
-        <div class="gallery-caption">Prefabrykacja i montaż rozdzielnicy domowej</div>
-      </div>
-      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja2.jpg')">
-        <img src="realizacje/realizacja2.jpg" alt="Rozdzielnica 2" loading="lazy">
-        <div class="gallery-caption">Modernizacja rozdzielnicy głównej z zabezpieczeniami</div>
-      </div>
-      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja3.jpg')">
-        <img src="realizacje/realizacja3.jpg" alt="Rozdzielnica 3" loading="lazy">
-        <div class="gallery-caption">Rozdzielnica podtynkowa – estetyczne ułożenie przewodów</div>
-      </div>
-      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja4.jpg')">
-        <img src="realizacje/realizacja4.jpg" alt="Rozdzielnica 4" loading="lazy">
-        <div class="gallery-caption">Rozdzielnica z ochroną przeciwprzepięciową i RCD</div>
-      </div>
+      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja1.jpg')"><img src="realizacje/realizacja1.jpg" loading="lazy"><div class="gallery-caption">Prefabrykacja i montaż rozdzielnicy domowej</div></div>
+      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja2.jpg')"><img src="realizacje/realizacja2.jpg" loading="lazy"><div class="gallery-caption">Modernizacja rozdzielnicy głównej z zabezpieczeniami</div></div>
+      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja3.jpg')"><img src="realizacje/realizacja3.jpg" loading="lazy"><div class="gallery-caption">Rozdzielnica podtynkowa – estetyczne ułożenie przewodów</div></div>
+      <div class="gallery-item" data-category="rozdzielnice" onclick="openLightbox('realizacje/realizacja4.jpg')"><img src="realizacje/realizacja4.jpg" loading="lazy"><div class="gallery-caption">Rozdzielnica z ochroną przeciwprzepięciową i RCD</div></div>
+      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja5.jpg')"><img src="realizacje/realizacja5.jpg" loading="lazy"><div class="gallery-caption">Oświetlenie LED w suficie podwieszanym</div></div>
+      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja6.jpg')"><img src="realizacje/realizacja6.jpg" loading="lazy"><div class="gallery-caption">Montaż profili LED w salonie</div></div>
+      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja7.jpg')"><img src="realizacje/realizacja7.jpg" loading="lazy"><div class="gallery-caption">Podświetlenie LED schodów i korytarza</div></div>
+      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja8.jpg')"><img src="realizacje/realizacja8.jpg" loading="lazy"><div class="gallery-caption">Dekoracyjne oświetlenie LED w kuchni</div></div>
+      <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja9.jpg')"><img src="realizacje/realizacja9.jpg" loading="lazy"><div class="gallery-caption">Montaż lamp wiszących i sufitowych</div></div>
+      <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja10.jpg')"><img src="realizacje/realizacja10.jpg" loading="lazy"><div class="gallery-caption">Oświetlenie zewnętrzne elewacji budynku</div></div>
+            <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja11.jpg')"><img src="realizacje/realizacja11.jpg" loading="lazy"><div class="gallery-caption">Oświetlenie ogrodowe i podjazdu</div></div>
+      <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja12.jpg')"><img src="realizacje/realizacja12.jpg" loading="lazy"><div class="gallery-caption">Montaż opraw szynowych i punktowych</div></div>
+      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja13.jpg')"><img src="realizacje/realizacja13.jpg" loading="lazy"><div class="gallery-caption">Montaż osprzętu elektrycznego i ramek wielokrotnych</div></div>
+      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja14.jpg')"><img src="realizacje/realizacja14.jpg" loading="lazy"><div class="gallery-caption">Gniazda siłowe i hermetyczne w garażu</div></div>
+      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja15.jpg')"><img src="realizacje/realizacja15.jpg" loading="lazy"><div class="gallery-caption">Biały montaż – gniazda i łączniki podtynkowe</div></div>
+      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja16.jpg')"><img src="realizacje/realizacja16.jpg" loading="lazy"><div class="gallery-caption">Gniazda nablatowe i zasilanie sprzętu AGD</div></div>
+      <div class="gallery-item" data-category="pomiary" onclick="openLightbox('realizacje/realizacja17.jpg')"><img src="realizacje/realizacja17.jpg" loading="lazy"><div class="gallery-caption">Pomiary odbiorcze instalacji elektrycznej</div></div>
+      <div class="gallery-item" data-category="pomiary" onclick="openLightbox('realizacje/realizacja18.jpg')"><img src="realizacje/realizacja18.jpg" loading="lazy"><div class="gallery-caption">Badanie skuteczności ochrony przeciwporażeniowej i RCD</div></div>
+      <div class="gallery-item" data-category="pomiary" onclick="openLightbox('realizacje/realizacja19.jpg')"><img src="realizacje/realizacja19.jpg" loading="lazy"><div class="gallery-caption">Pomiar rezystancji izolacji przewodów oraz uziemienia</div></div>
+      <div class="gallery-item" data-category="pomiary" onclick="openLightbox('realizacje/realizacja20.jpg')"><img src="realizacje/realizacja20.jpg" loading="lazy"><div class="gallery-caption">Okresowy przegląd instalacji i protokoły pomiarowe</div></div>
+    </div>
+  </section>
 
-      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja5.jpg')">
-        <img src="realizacje/realizacja5.jpg" alt="LED 1" loading="lazy">
-        <div class="gallery-caption">Oświetlenie LED w suficie podwieszanym</div>
-      </div>
-      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja6.jpg')">
-        <img src="realizacje/realizacja6.jpg" alt="LED 2" loading="lazy">
-        <div class="gallery-caption">Montaż profili LED w salonie</div>
-      </div>
-      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja7.jpg')">
-        <img src="realizacje/realizacja7.jpg" alt="LED 3" loading="lazy">
-        <div class="gallery-caption">Podświetlenie LED schodów i korytarza</div>
-      </div>
-      <div class="gallery-item" data-category="ledy" onclick="openLightbox('realizacje/realizacja8.jpg')">
-        <img src="realizacje/realizacja8.jpg" alt="LED 4" loading="lazy">
-        <div class="gallery-caption">Dekoracyjne oświetlenie LED w kuchni</div>
-      </div>
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Powiększone zdjęcie">
+  </div>
 
-      <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja9.jpg')">
-        <img src="realizacje/realizacja9.jpg" alt="Oświetlenie 1" loading="lazy">
-        <div class="gallery-caption">Montaż lamp wiszących i sufitowych</div>
+  <section id="dlaczego-my" class="features-section">
+    <h2>Dlaczego EL Tech?</h2>
+    <div class="features-container">
+      <div class="feature-box">
+        <h3>Uprawnienia SEP</h3>
+        <p>Posiadamy pełne kwalifikacje do wykonywania prac instalacyjnych oraz pomiarowych.</p>
       </div>
-      <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja10.jpg')">
-        <img src="realizacje/realizacja10.jpg" alt="Oświetlenie 2" loading="lazy">
-        <div class="gallery-caption">Oświetlenie zewnętrzne elewacji budynku</div>
+      <div class="feature-box">
+        <h3>Darmowa wycena</h3>
+        <p>Dojeżdżamy do klienta, doradzamy optymalne rozwiązania i przygotowujemy przejrzysty kosztorys.</p>
       </div>
-      <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja11.jpg')">
-        <img src="realizacje/realizacja11.jpg" alt="Oświetlenie 3" loading="lazy">
-        <div class="gallery-caption">Oświetlenie ogrodowe i podjazdu</div>
+      <div class="feature-box">
+        <h3>Działamy lokalnie</h3>
+        <p>Obsługujemy Siemiatycze oraz okoliczne miejscowości w promieniu do 50 km.</p>
       </div>
-      <div class="gallery-item" data-category="oswietlenie" onclick="openLightbox('realizacje/realizacja12.jpg')">
-        <img src="realizacje/realizacja12.jpg" alt="Oświetlenie 4" loading="lazy">
-        <div class="gallery-caption">Montaż opraw szynowych i punktowych</div>
-      </div>
+    </div>
+  </section>
 
-      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja13.jpg')">
-        <img src="realizacje/realizacja13.jpg" alt="Gniazda 1" loading="lazy">
-        <div class="gallery-caption">Montaż osprzętu elektrycznego i ramek wielokrotnych</div>
-      </div>
-      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja14.jpg')">
-        <img src="realizacje/realizacja14.jpg" alt="Gniazda 2" loading="lazy">
-        <div class="gallery-caption">Gniazda siłowe i hermetyczne w garażu</div>
-      </div>
-      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja15.jpg')">
-        <img src="realizacje/realizacja15.jpg" alt="Gniazda 3" loading="lazy">
-        <div class="gallery-caption">Biały montaż – gniazda i łączniki podtynkowe</div>
-      </div>
-      <div class="gallery-item" data-category="gniazda" onclick="openLightbox('realizacje/realizacja16.jpg')">
-        <img src="realizacje/realizacja16.jpg" alt="Gniazda 4" loading="lazy">
-        <div class="gallery-caption">Gniazda nablatowe i zasilanie sprzętu AGD</div>
-      </div>
+  <section id="kontakt">
+    <div class="emergency-banner">
+      <h3>Nagła awaria prądu?</h3>
+      <p>Nie ryzykuj samodzielnych napraw – skontaktuj się z nami, aby szybko przywrócić zasilanie.</p>
+      <a href="tel:791612179" class="btn">Zadzwoń teraz: 791 612 179</a>
+    </div>
 
-      <div class="gallery-item" data-category="pomiary" onclick="openLightbox('realizacje/realizacja17.jpg')">
-        <img src="realizacje/realizacja17.jpg" alt="Pomiary 1" loading="lazy">
-        <div class="gallery-caption">Pomiary odbiorcze instalacji elektrycznej</div>
+    <h2 style="margin-top: 50px;">Kontakt i Szybka Wycena</h2>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <strong>📍 Lokalizacja</strong>
+        <p>Siemiatycze i okolice<br>(woj. podlaskie)</p>
       </div>
-      <div class="gallery-item" data-category="pomiary" onclick="openLightbox('realizacje/realizacja18.jpg')">
-        <img src="realizacje/realizacja18.jpg" alt="Pomiary 2" loading="lazy">
-        <div class="gallery-caption">Badanie skuteczności ochrony przeciwporażeniowej i RCD</div>
+      <div class="contact-item">
+        <strong>📞 Telefon</strong>
+        <p><a href="tel:791612179">791 612 179</a></p>
       </div>
-      <div class="gallery-item" data-category="pomiary" onclick="openLightbox('realizacje/realizacja19.jpg')">
+      <div class="contact-item">
+        <strong>✉️ E-mail</strong>
+        <p><a href="mailto:eltech.elektroinstal@gmail.com">eltech.elektroinstal@gmail.com</a></p>
+      </div>
+      <div class="contact-item">
+        <strong>🌐 Strona WWW</strong>
+        <p><a href="https://elektryczne.pl" target="_blank">www.eltech-instalacje.elektryczne.pl</a></p>
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="sendInquiry(event)">
+      <h3>Wyślij zapytanie o wycenę</h3>
+      <div class="form-row">
+        <input type="text" id="client-name" placeholder="Twoje imię / miejscowość" required>
+        <input type="tel" id="client-phone" placeholder="Twój numer telefonu" required>
+      </div>
+      <select id="service-type">
+        <option value="Nowa instalacja elektryczna">Nowa instalacja elektryczna</option>
+        <option value="Modernizacja instalacji">Modernizacja instalacji</option>
+        <option value="Montaż rozdzielnicy">Montaż / wymiana rozdzielnicy</option>
+        <option value="Oświetlenie / LED">Oświetlenie / taśmy LED</option>
+        <option value="Pomiary elektryczne">Pomiary elektryczne</option>
+        <option value="Usuwanie awarii">Usuwanie awarii</option>
+        <option value="Inna usługa">Inna usługa</option>
+      </select>
+      <textarea id="client-msg" rows="4" placeholder="Opisz krótko zakres prac lub usterkę..." required></textarea>
+      <button type="submit" class="btn" style="border: none; cursor: pointer; width: 100%; font-size: 1rem;">✉️ Wyślij zapytanie</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 EL Tech Instalacje Elektryczne – Profesjonalnie. Bezpiecznie. Na czas.</p>
+  </footer>
+
+  <a href="tel:791612179" class="mobile-call">📞 Zadzwoń teraz: 791 612 179</a>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').style.display = 'flex';
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').style.display = 'none';
+    }
+    function filterGallery(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        if (category === 'all' || item.getAttribute('data-category') === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+    function sendInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('client-name').value;
+      const phone = document.getElementById('client-phone').value;
+      const service = document.getElementById('service-type').value;
+      const msg = document.getElementById('client-msg').value;
+      const subject = encodeURIComponent('Zapytanie ze strony WWW: ' + service);
+      const body = encodeURIComponent('Klient: ' + name + '\nTelefon: ' + phone + '\nUsługa: ' + service + '\n\nOpis:\n' + msg);
+      window.location.href = 'mailto:eltech.elektroinstal@https://gmail.com' + subject + '&body=' + body;
+    }
+  </script>
+
+</body>
+</html>
+
