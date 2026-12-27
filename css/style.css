@@ -1,7 +1,5 @@
----
-
-### 2. Kompletny kod pliku `css/style.css`
-Zaznacz całość w pliku `css/style.css` na GitHubie (`Ctrl + A`), usuń i wklej poniższy kod:
+### Krok 2: Kompletny, czysty plik `css/style.css`
+Otwórz `css/style.css` na GitHubie, zaznacz wszystko (`Ctrl + A`), usuń i wklej dokładnie ten kod:
 
 ```css
 :root {
@@ -27,10 +25,10 @@ body {
   line-height: 1.6;
 }
 
-/* Nawigacja na całą szerokość ekranu */
+/* Nawigacja */
 nav {
-  background: #000;
-  padding: 12px 30px;
+  background: #000000;
+  padding: 12px 25px;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -39,8 +37,6 @@ nav {
 
 .nav-container {
   width: 100%;
-  max-width: 100%;
-  margin: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -48,14 +44,8 @@ nav {
   gap: 15px;
 }
 
-.logo {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-}
-
 .logo img {
-  height: 55px;
+  height: 50px;
   width: auto;
   display: block;
 }
@@ -63,30 +53,28 @@ nav {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 22px;
   flex-wrap: wrap;
 }
 
 .nav-links a {
-  color: var(--text-light);
+  color: #ffffff;
   text-decoration: none;
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: 0.95rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  transition: color 0.3s;
 }
 
 .nav-links a:hover {
   color: var(--accent);
 }
 
-/* Nagłówek główny z pełnoekranowym banerem */
+/* Baner główny */
 .hero-banner {
   background: #111111;
-  color: var(--text-light);
+  color: #ffffff;
   text-align: center;
-  padding: 0;
   border-bottom: 3px solid var(--accent);
 }
 
@@ -98,7 +86,7 @@ nav {
 
 .banner-image-wrapper img {
   width: 100%;
-  max-height: 560px;
+  max-height: 440px;
   object-fit: cover;
   display: block;
 }
@@ -106,37 +94,41 @@ nav {
 .hero-cta-bar {
   max-width: 900px;
   margin: auto;
-  padding: 35px 20px 45px 20px;
+  padding: 30px 20px 40px 20px;
 }
 
 .hero-cta-bar p.subtitle {
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   max-width: 680px;
   margin: 0 auto 25px auto;
   color: #e0e0e0;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .btn {
   display: inline-block;
   background: var(--accent);
   color: var(--bg-dark);
-  padding: 14px 28px;
+  padding: 14px 26px;
   text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
-  transition: background 0.3s, transform 0.2s;
 }
 
 .btn:hover {
   background: var(--accent-hover);
-  transform: translateY(-2px);
 }
 
 .btn-outline {
   background: transparent;
   color: var(--accent);
   border: 2px solid var(--accent);
-  margin-left: 10px;
 }
 
 .btn-outline:hover {
@@ -144,18 +136,17 @@ nav {
   color: var(--bg-dark);
 }
 
-/* Sekcje ogólne */
+/* Sekcje */
 section {
   max-width: 1050px;
   margin: auto;
-  padding: 65px 20px;
+  padding: 60px 20px;
 }
 
 h2 {
   text-align: center;
   font-size: 2rem;
   margin-bottom: 40px;
-  position: relative;
 }
 
 h2::after {
@@ -167,7 +158,7 @@ h2::after {
   margin: 10px auto 0;
 }
 
-/* Siatka usług ze zdjęciami */
+/* Usługi */
 .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -180,13 +171,6 @@ h2::after {
   overflow: hidden;
   box-shadow: 0 4px 10px rgba(0,0,0,0.06);
   border-top: 4px solid var(--accent);
-  transition: transform 0.3s;
-  display: flex;
-  flex-direction: column;
-}
-
-.card:hover {
-  transform: translateY(-5px);
 }
 
 .card-img {
@@ -198,15 +182,14 @@ h2::after {
 }
 
 .card-body {
-  padding: 22px 25px 25px 25px;
+  padding: 20px 25px 25px 25px;
 }
 
 .card h3 {
   margin-top: 0;
-  color: var(--bg-dark);
 }
 
-/* Przyciski filtrowania galerii */
+/* Filtry galerii */
 .filter-buttons {
   display: flex;
   justify-content: center;
@@ -219,22 +202,19 @@ h2::after {
   background: var(--card-bg);
   color: var(--bg-dark);
   border: 2px solid var(--bg-dark);
-  padding: 10px 18px;
+  padding: 10px 16px;
   border-radius: 6px;
   font-weight: bold;
-  font-size: 0.95rem;
   cursor: pointer;
-  transition: all 0.25s;
 }
 
 .filter-btn:hover,
 .filter-btn.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: var(--bg-dark);
 }
 
-/* Galeria / Realizacje */
+/* Galeria */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -247,11 +227,6 @@ h2::after {
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
   cursor: pointer;
-  transition: transform 0.3s;
-}
-
-.gallery-item:hover {
-  transform: translateY(-5px);
 }
 
 .gallery-item img {
@@ -264,11 +239,10 @@ h2::after {
 .gallery-caption {
   padding: 15px;
   font-weight: 600;
-  font-size: 0.95rem;
   border-top: 3px solid var(--accent);
 }
 
-/* Okno powiększenia zdjęcia (Lightbox) */
+/* Lightbox */
 .lightbox {
   display: none;
   position: fixed;
@@ -300,10 +274,10 @@ h2::after {
   cursor: pointer;
 }
 
-/* Sekcja Dlaczego my */
+/* O firmie */
 .features-section {
   background: var(--bg-dark);
-  color: var(--text-light);
+  color: #ffffff;
   max-width: 100%;
 }
 
@@ -330,11 +304,6 @@ h2::after {
   margin: 20px auto;
 }
 
-.emergency-banner h3 {
-  margin: 0 0 10px 0;
-  font-size: 1.5rem;
-}
-
 .emergency-banner .btn {
   background: var(--bg-dark);
   color: var(--accent);
@@ -349,13 +318,11 @@ h2::after {
   background: var(--card-bg);
   padding: 30px;
   border-radius: 8px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
   margin-bottom: 30px;
 }
 
 .contact-item strong {
   display: block;
-  font-size: 1.1rem;
   margin-bottom: 5px;
 }
 
@@ -365,21 +332,11 @@ h2::after {
   font-weight: bold;
 }
 
-.contact-item a:hover {
-  text-decoration: underline;
-}
-
 .contact-form {
   background: var(--card-bg);
   padding: 30px;
   border-radius: 8px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
   border-top: 4px solid var(--accent);
-}
-
-.contact-form h3 {
-  margin-top: 0;
-  margin-bottom: 20px;
 }
 
 .form-row {
@@ -393,11 +350,10 @@ h2::after {
 .contact-form select,
 .contact-form textarea {
   width: 100%;
-  padding: 12px 15px;
+  padding: 12px;
   border: 1px solid #ccc;
   border-radius: 6px;
   font-family: inherit;
-  font-size: 0.95rem;
   margin-bottom: 15px;
 }
 
@@ -405,38 +361,27 @@ h2::after {
   margin-bottom: 0;
 }
 
-.contact-form input:focus,
-.contact-form select:focus,
-.contact-form textarea:focus {
-  outline: none;
-  border-color: var(--bg-dark);
-}
-
 /* Stopka */
 footer {
-  background: #000;
-  color: #888;
+  background: #000000;
+  color: #888888;
   text-align: center;
   padding: 25px 20px;
-  font-size: 0.9rem;
 }
 
-/* Przyklejony przycisk na telefonach */
 .mobile-call {
   display: none;
 }
 
+/* Widok na telefonach */
 @media (max-width: 700px) {
-  nav {
-    padding: 12px 15px;
-  }
   .nav-container {
     flex-direction: column;
     justify-content: center;
-    gap: 12px;
+    gap: 10px;
   }
   .logo img {
-    height: 48px;
+    height: 44px;
   }
   .nav-links {
     display: flex;
@@ -444,15 +389,10 @@ footer {
     gap: 14px;
     width: 100%;
     padding-top: 8px;
-    border-top: 1px solid #222;
+    border-top: 1px solid #222222;
   }
   .nav-links a {
     font-size: 0.85rem;
-    margin-left: 0;
-  }
-  .btn-outline {
-    margin: 10px 0 0 0;
-    display: block;
   }
   .mobile-call {
     display: block;
@@ -467,7 +407,6 @@ footer {
     font-weight: bold;
     text-decoration: none;
     z-index: 999;
-    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
   }
   footer {
     padding-bottom: 70px;
